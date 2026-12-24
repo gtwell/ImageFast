@@ -1,0 +1,36 @@
+name: 问题反馈
+description: 报告可复现的问题
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: ImageFast 版本
+      placeholder: 例如 1.11.0，便携版 / 安装版
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Windows 版本与显示缩放
+      placeholder: 例如 Windows 11 x64，150%
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤
+      description: 写明操作顺序、文件格式；如需样本，请使用有权分享的脱敏文件。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果与实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 截图或补充信息
+      description: 请隐藏私人路径和文件内容。安全问题参见 SECURITY.md。
