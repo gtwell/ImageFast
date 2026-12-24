@@ -1,0 +1,2 @@
+# Only needed to generate synthetic test fixtures; not an app runtime dependency.
+Pillow>=10.0,<13.0

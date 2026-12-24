@@ -1,0 +1,17 @@
+.tools/
+build/
+build-*/
+out/
+.vs/
+.vscode/
+*.user
+*.suo
+*.pdb
+.env
+.env.*
+dist/
+test-output/
+third_party/libwebp-1.6.0/
+*.ini
+__pycache__/
+*.pyc
